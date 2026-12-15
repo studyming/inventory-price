@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "revision": 4,
+ "revision": 5,
  "inventoryDate": "2026-12-10",
  "checkedDate": "2026-12-15",
- "checkedAt": "2026-12-15T06:45:30+00:00",
+ "checkedAt": "2026-12-15T06:46:43+00:00",
  "items": [
   {
    "name": "커비의에어라이더 큐브키링",
@@ -1262,8 +1262,8 @@
    "name": "동물의 숲 아미보 플러스 카드 · 캠핑카 1팩",
    "category": "주변기기",
    "online": true,
-   "status": "master",
-   "date": "2026-12-10",
+   "status": "current",
+   "date": "2026-12-15",
    "offers": [
     {
      "seller": "11번가 · GAMMAC",
@@ -1283,8 +1283,8 @@
    "note": "",
    "id": "p027",
    "lastAttemptDate": "2026-12-15",
-   "needsReconfirmation": true,
-   "checkResult": "unconfirmed_lower"
+   "needsReconfirmation": false,
+   "checkResult": "verified"
   },
   {
    "name": "스위치 슈퍼마리오3D월드+퓨리월드",
@@ -4560,80 +4560,80 @@
    "name": "스위치 2 마리오테니스 피버",
    "category": "게임 타이틀",
    "online": true,
-   "status": "master",
-   "date": "2026-12-10",
+   "status": "current",
+   "date": "2026-12-15",
    "offers": [
     {
      "seller": "옥션",
      "price": 69390,
      "shipping": 0,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE715&safe_trade=4&fee_type=T&link_pcode=F507067206&package=0&setpc=0&r=17968865475493"
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE715&safe_trade=4&fee_type=T&link_pcode=F507067206&package=0&setpc=0&r=17973172039893"
     },
     {
      "seller": "G마켓",
      "price": 70650,
      "shipping": 0,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE128&safe_trade=4&fee_type=T&link_pcode=4635791234&package=0&setpc=0&r=17968865474428"
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE128&safe_trade=4&fee_type=T&link_pcode=4635791234&package=0&setpc=0&r=17973172035976"
     },
     {
      "seller": "옥션",
      "price": 70650,
      "shipping": 0,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE715&safe_trade=4&fee_type=T&link_pcode=F442305201&package=0&setpc=0&r=17968865478970"
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE715&safe_trade=4&fee_type=T&link_pcode=F442305201&package=0&setpc=0&r=17973172035320"
     },
     {
      "seller": "롯데백화점",
      "price": 69800,
      "shipping": 2500,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=TLC16&safe_trade=4&fee_type=T&link_pcode=LE1220812710&package=0&setpc=0&r=17968865472642"
-    },
-    {
-     "seller": "옥션",
-     "price": 69490,
-     "shipping": 3000,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE715&safe_trade=4&fee_type=T&link_pcode=F519134319&package=0&setpc=0&r=17968865479891"
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=TLC16&safe_trade=4&fee_type=T&link_pcode=LE1220812710&package=0&setpc=0&r=17973172036182"
     },
     {
      "seller": "주식회사 신세계라이브쇼핑",
      "price": 73800,
      "shipping": 0,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=TRB03&safe_trade=4&fee_type=T&link_pcode=30263487&package=0&setpc=0&r=17968865471966"
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=TRB03&safe_trade=4&fee_type=T&link_pcode=30263487&package=0&setpc=0&r=17973172037270"
     },
     {
      "seller": "SSG.COM",
      "price": 73861,
      "shipping": 0,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=TN118&safe_trade=4&fee_type=T&link_pcode=1000772401293&package=0&setpc=0&r=17968865475924"
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=TN118&safe_trade=4&fee_type=T&link_pcode=1000772401293&package=0&setpc=0&r=17973172032194"
     },
     {
      "seller": "롯데ON",
      "price": 74010,
      "shipping": 0,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE309&safe_trade=4&fee_type=T&link_pcode=LO2637615532&package=0&setpc=0&r=17968865475124"
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE309&safe_trade=4&fee_type=T&link_pcode=LO2637615532&package=0&setpc=0&r=17973172037380"
+    },
+    {
+     "seller": "옥션",
+     "price": 72720,
+     "shipping": 2500,
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE715&safe_trade=4&fee_type=T&link_pcode=F531347277&package=0&setpc=0&r=17973172038980"
+    },
+    {
+     "seller": "옥션",
+     "price": 72240,
+     "shipping": 3000,
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE715&safe_trade=4&fee_type=T&link_pcode=F447322599&package=0&setpc=0&r=17973172037965"
+    },
+    {
+     "seller": "옥션",
+     "price": 72920,
+     "shipping": 2500,
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE715&safe_trade=4&fee_type=T&link_pcode=F447521037&package=0&setpc=0&r=17973172034816"
     },
     {
      "seller": "SSG.COM",
      "price": 75498,
      "shipping": 0,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=TN118&safe_trade=4&fee_type=T&link_pcode=1000804749810&package=0&setpc=0&r=17968865479806"
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=TN118&safe_trade=4&fee_type=T&link_pcode=1000804749810&package=0&setpc=0&r=17973172032732"
     },
     {
      "seller": "11번가",
      "price": 75560,
      "shipping": 0,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=TH201&safe_trade=4&fee_type=T&link_pcode=9203530279&package=0&setpc=0&r=17968865477624"
-    },
-    {
-     "seller": "신세계몰",
-     "price": 76145,
-     "shipping": 0,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=ED901&safe_trade=4&fee_type=T&link_pcode=1000772401293&package=0&setpc=0&r=17968865475113"
-    },
-    {
-     "seller": "이마트몰",
-     "price": 76145,
-     "shipping": 0,
-     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=EE311&safe_trade=4&fee_type=T&link_pcode=1000772401293&package=0&setpc=0&r=17968865476407"
+     "url": "https://prod.danawa.com/bridge/loadingBridge.html?cate1=1393&cate2=200028&cate3=200124&cate4=200136&pcode=103519769&cmpnyc=TH201&safe_trade=4&fee_type=T&link_pcode=9203530279&package=0&setpc=0&r=17973172033289"
     }
    ],
    "compareUrl": "https://prod.danawa.com/info/?pcode=103519769",
@@ -4641,8 +4641,8 @@
    "note": "",
    "id": "p067",
    "lastAttemptDate": "2026-12-15",
-   "needsReconfirmation": true,
-   "checkResult": "unavailable"
+   "needsReconfirmation": false,
+   "checkResult": "verified"
   },
   {
    "name": "스위치 2 슈퍼마리오브라더스원더+다함께방울파크",
@@ -7408,8 +7408,8 @@
  "stats": {
   "total": 109,
   "online": 89,
-  "current": 85,
-  "master": 14,
+  "current": 87,
+  "master": 12,
   "none": 10,
   "attempted": 98
  }
