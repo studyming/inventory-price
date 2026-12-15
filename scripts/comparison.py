@@ -343,7 +343,11 @@ def extract(key, html, name):
     page = CatalogParser(key)
     page.feed(html)
     page.close()
-    if source_key(page.page_url) != key or norm(page.title) != norm(EXPECTED_TITLES[key]):
+    titles = {norm(EXPECTED_TITLES[key])}
+    if key == "D103519769":
+        # The same Korean-supported Switch 2 package is also listed without 한글판.
+        titles.add(norm("[다나와] 마리오 테니스 피버 SWITCH2, 패키지칩"))
+    if source_key(page.page_url) != key or norm(page.title) not in titles:
         raise ValueError("catalog identity or edition changed")
     convert = danawa_row if key[0] == "D" else enuri_row
     offers = []
