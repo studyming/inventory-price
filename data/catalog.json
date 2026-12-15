@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "revision": 5,
+ "revision": 6,
  "inventoryDate": "2026-12-10",
  "checkedDate": "2026-12-15",
- "checkedAt": "2026-12-15T06:46:43+00:00",
+ "checkedAt": "2026-12-15T06:48:22+00:00",
  "items": [
   {
    "name": "커비의에어라이더 큐브키링",
@@ -231,7 +231,8 @@
    "id": "p011",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 조이콘 L/R 블루·레드",
@@ -340,7 +341,8 @@
    "id": "p013",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 마리오카트8디럭스",
@@ -428,7 +430,8 @@
    "id": "p014",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 조이콘LR 네온그린핑크",
@@ -516,7 +519,8 @@
    "id": "p015",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 별의커비 스타얼라이즈",
@@ -604,7 +608,8 @@
    "id": "p016",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 뉴슈퍼마리오브라더스U디럭스",
@@ -692,7 +697,8 @@
    "id": "p017",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 포켓몬스터 실드",
@@ -780,7 +786,8 @@
    "id": "p018",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 조이콘LR 네온퍼플오렌지",
@@ -844,7 +851,8 @@
    "id": "p019",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 링피트어드벤처",
@@ -932,7 +940,8 @@
    "id": "p020",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 루이지맨션3",
@@ -1020,7 +1029,8 @@
    "id": "p021",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 모여봐요동물의숲",
@@ -1108,7 +1118,8 @@
    "id": "p022",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "동물의 숲 아미보 카드 1탄 · 한글판 1팩",
@@ -1284,7 +1295,8 @@
    "id": "p027",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unconfirmed_lower"
   },
   {
    "name": "스위치 슈퍼마리오3D월드+퓨리월드",
@@ -1372,7 +1384,8 @@
    "id": "p028",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "닌텐도 스위치 OLED 화이트 본체",
@@ -1460,7 +1473,8 @@
    "id": "p029",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unconfirmed_lower"
   },
   {
    "name": "스위치 별의커비 디스커버리",
@@ -1548,7 +1562,8 @@
    "id": "p030",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 휴대용 케이스 & 화면 보호 필름",
@@ -1710,7 +1725,8 @@
    "id": "p033",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 포켓몬레전드 아르세우스",
@@ -1798,7 +1814,8 @@
    "id": "p034",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 스포츠",
@@ -1886,7 +1903,8 @@
    "id": "p035",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 마리오카트8디럭스 부스터코스패스",
@@ -1974,7 +1992,8 @@
    "id": "p036",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 스플래툰3",
@@ -2062,7 +2081,8 @@
    "id": "p037",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 포켓몬스터 스칼렛",
@@ -2150,7 +2170,8 @@
    "id": "p038",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 별의커비 WII디럭스",
@@ -2238,7 +2259,8 @@
    "id": "p039",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 젤다의전설 티어스오브더킹덤",
@@ -2326,7 +2348,8 @@
    "id": "p040",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 피크민4",
@@ -2414,7 +2437,8 @@
    "id": "p041",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 슈퍼마리오브라더스 원더",
@@ -2502,7 +2526,8 @@
    "id": "p042",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 조이콘LR 파스텔핑크",
@@ -2536,7 +2561,8 @@
    "id": "p043",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 마리오파티 잼버리",
@@ -2624,7 +2650,8 @@
    "id": "p044",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 조이콘2LR 라이트블루레드",
@@ -2712,7 +2739,8 @@
    "id": "p045",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 프로컨트롤러",
@@ -2800,7 +2828,8 @@
    "id": "p046",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 조이콘2충전그립",
@@ -2888,7 +2917,8 @@
    "id": "p047",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 조이콘2핸들2개세트",
@@ -2976,7 +3006,8 @@
    "id": "p048",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 스위치 2휴대용케이스",
@@ -3064,7 +3095,8 @@
    "id": "p049",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 젤다의전설 브레스오브더와일드 스위치 2에디션",
@@ -3152,7 +3184,8 @@
    "id": "p050",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 젤다의전설 티어스오브더킹덤 스위치 2에디션",
@@ -3240,7 +3273,8 @@
    "id": "p051",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 본체 스위치 2 마리오카트월드번들",
@@ -3328,7 +3362,8 @@
    "id": "p052",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 AC어댑터",
@@ -3416,7 +3451,8 @@
    "id": "p053",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 스위치 2카메라",
@@ -3504,7 +3540,8 @@
    "id": "p054",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 마리오카트월드",
@@ -3592,7 +3629,8 @@
    "id": "p055",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 동키콩바난자",
@@ -3680,7 +3718,8 @@
    "id": "p056",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 마리오파티 잼버리+잼버리TV",
@@ -3768,7 +3807,8 @@
    "id": "p057",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 세계게임전집51",
@@ -3856,7 +3896,8 @@
    "id": "p058",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 별의커비 디스커버리+스타리월드",
@@ -3944,7 +3985,8 @@
    "id": "p059",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 포켓몬스터 레전드Z-A",
@@ -4032,7 +4074,8 @@
    "id": "p060",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 포켓몬스터 레전드Z-A",
@@ -4120,7 +4163,8 @@
    "id": "p061",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 슈퍼마리오갤럭시+갤럭시2",
@@ -4208,7 +4252,8 @@
    "id": "p062",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 젤다무쌍 봉인전기",
@@ -4296,7 +4341,8 @@
    "id": "p063",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 커비의에어라이더",
@@ -4384,7 +4430,8 @@
    "id": "p064",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 포켓몬스터 레전드Z-A 메가차원러시",
@@ -4472,7 +4519,8 @@
    "id": "p065",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 조이콘2LR 라이트퍼플그린",
@@ -4554,7 +4602,8 @@
    "id": "p066",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 마리오테니스 피버",
@@ -4642,7 +4691,8 @@
    "id": "p067",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 슈퍼마리오브라더스원더+다함께방울파크",
@@ -4730,7 +4780,8 @@
    "id": "p068",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 친구모아아일랜드 두근두근라이프",
@@ -4818,7 +4869,8 @@
    "id": "p069",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 요시와신기한도감",
@@ -4906,7 +4958,8 @@
    "id": "p070",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 스타폭스",
@@ -4994,7 +5047,8 @@
    "id": "p071",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 스플래툰 레이더스",
@@ -5082,7 +5136,8 @@
    "id": "p072",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 피트니스복싱3 스위치 2에디션",
@@ -5170,7 +5225,8 @@
    "id": "p073",
    "needsReconfirmation": false,
    "lastAttemptDate": "2026-12-15",
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 조이콘2LR 블루라이트옐로",
@@ -5258,7 +5314,8 @@
    "id": "p074",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 포켓몬도감 게임카드 케이스",
@@ -5314,7 +5371,7 @@
    "id": "p076",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": true,
-   "checkResult": "unconfirmed_lower"
+   "checkResult": "unavailable"
   },
   {
    "name": "스위치 2 HORI 포코피아 볼트케이스 슬림 (하이브리드 파우치)",
@@ -5458,7 +5515,8 @@
    "id": "p079",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "닌텐도 마리오 봉제인형 S",
@@ -5684,7 +5742,8 @@
    "id": "p086",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 파이어엠블렘 만자천홍 일반판",
@@ -5772,7 +5831,8 @@
    "id": "p087",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 마인크래프트 던전스2",
@@ -5860,7 +5920,8 @@
    "id": "p088",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 스포츠 리조트",
@@ -5948,7 +6009,8 @@
    "id": "p089",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 제노블레이드 클로니클스2 NS2E",
@@ -6036,7 +6098,8 @@
    "id": "p090",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 귀멸의칼날 히노카미혈풍담NS2E+캐릭터패스",
@@ -6124,7 +6187,8 @@
    "id": "p091",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 마인크래프트",
@@ -6212,7 +6276,8 @@
    "id": "p092",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 스텔라블레이드 컴플리트에디션",
@@ -6300,7 +6365,8 @@
    "id": "p093",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 본체 스위치 2 스포츠 리조트세트",
@@ -6388,7 +6454,8 @@
    "id": "p094",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unconfirmed_lower"
   },
   {
    "name": "스위치 2 몬스터헌터 와일즈 디럭스에디션",
@@ -6564,7 +6631,8 @@
    "id": "p096",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 PRO컨트롤러 젤다의전설40주년기념에디션",
@@ -6674,7 +6742,8 @@
    "id": "p098",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 포켓몬 포코피아+익스팬션패스",
@@ -6762,7 +6831,8 @@
    "id": "p099",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 포켓몬스터 레전드Z-A+메가차원러시",
@@ -6850,7 +6920,8 @@
    "id": "p100",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 본체 스위치 2 몬스터헌터 와일즈 세트",
@@ -7014,7 +7085,8 @@
    "id": "p102",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 무선 호리패드 터보 젤다의전설",
@@ -7066,7 +7138,8 @@
    "id": "p103",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 푸시카드케이스 6 젤다의전설",
@@ -7226,7 +7299,8 @@
    "id": "p107",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unavailable"
   },
   {
    "name": "스위치 2 본체 스위치 2 셀렉트원세트",
@@ -7314,7 +7388,8 @@
    "id": "p108",
    "lastAttemptDate": "2026-12-15",
    "needsReconfirmation": false,
-   "checkResult": "verified"
+   "checkResult": "verified",
+   "lastAttemptResult": "unconfirmed_lower"
   },
   {
    "name": "스위치 2 진격의거인3",
