@@ -1,0 +1,82 @@
+name: 가격 조사 및 페이지 게시
+on:
+  schedule:
+    - cron: '0 0 * * *'  # 한국 시간 매일 오전 9시 (UTC+9)
+  workflow_dispatch:
+    inputs:
+      publish_only:
+        description: '가격 조회 없이 마지막으로 확인한 자료만 다시 게시'
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'web/**'
+      - 'data/catalog.json'
+      - '.github/workflows/prices.yml'
+
+concurrency:
+  group: public-retail-price-page
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    if: github.ref == format('refs/heads/{0}', github.event.repository.default_branch)
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    permissions:
+      contents: write
+      pages: read
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Check Pages configuration
+        uses: actions/configure-pages@v5
+      - name: Organize files on first upload
+        run: |
+          if [ -f catalog.json ] && [ ! -e data/catalog.json ]; then
+            mkdir -p scripts web data
+            git mv build.py refresh.py comparison.py retail.py scripts/
+            git mv template.html web/
+            git mv catalog.json data/
+          fi
+      - name: Refresh prices and seller links
+        if: github.event_name != 'workflow_dispatch' || inputs.publish_only != true
+        run: python3 scripts/refresh.py --catalog data/catalog.json
+      - name: Build price page
+        run: python3 scripts/build.py
+      - name: Keep the last successful prices
+        run: |
+          git add -- data/catalog.json
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Update public price observations'
+            git push origin "HEAD:$GITHUB_REF_NAME"
+          fi
+      - name: Prepare public files
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Publish price page
+        id: deploy
+        uses: actions/deploy-pages@v4
