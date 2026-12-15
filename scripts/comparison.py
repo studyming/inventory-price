@@ -378,8 +378,22 @@ def read_catalogs(item):
     for key in keys:
         try:
             offers = extract(key, download(key), item["name"])
-        except (OSError, ValueError, RecursionError):
+        except (OSError, ValueError, RecursionError) as exc:
+            # Only log public catalog IDs and failure categories.
+            cause = getattr(exc, "reason", exc)
+            detail = type(cause).__name__
+            if isinstance(exc, urllib.error.HTTPError):
+                detail = f"HTTP {exc.code}"
+            elif isinstance(exc, ValueError) and str(exc) in {
+                "catalog redirected to an unrelated page", "unrelated source",
+                "no catalog HTML", "unexpectedly large catalog page",
+                "access restriction", "catalog identity or edition changed",
+            }:
+                detail = str(exc)
+            print(f"{key}: {detail}", flush=True)
             continue
+        if not offers:
+            print(f"{key}: no matching seller quotes", flush=True)
         if offers:
             found.extend(offers)
             available.add(key)

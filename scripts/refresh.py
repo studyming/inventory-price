@@ -145,10 +145,18 @@ def refresh(path):
             counts[outcome] = counts.get(outcome, 0) + 1
             if outcome != "no_source":
                 item["lastAttemptDate"] = day
+            item.pop("lastAttemptResult", None)
             if update:
                 item.update(update)
                 item["date"] = day
                 item["status"] = "current"
+            elif (item["offers"] and item.get("date") == day
+                  and item.get("status") == "current"):
+                # A second run cannot invalidate a quote verified earlier today.
+                item["needsReconfirmation"] = False
+                item["checkResult"] = "verified"
+                item["lastAttemptResult"] = outcome
+                continue
             elif item["offers"]:
                 item["status"] = "master"
             else:
