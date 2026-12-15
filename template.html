@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#17213b">
+<title>게임·주변기기 가격 비교</title>
+<meta name="description" content="게임기와 타이틀, 주변기기의 상품가와 배송비를 비교하고 판매처와 확인일을 조회합니다.">
+<style>
+:root{--ink:#17213b;--muted:#536079;--rule:#dbe2eb;--brand:#304cb2;--light:#edf1ff;--base:#f4f6fa;font:100%/1.55 "Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;color:var(--ink);background:var(--base);color-scheme:light}*{box-sizing:border-box}body{margin:0;word-break:keep-all}button,input,select{font:inherit;color:inherit}button,a,input,select,summary{touch-action:manipulation}button{cursor:pointer}a{color:var(--brand);text-underline-offset:3px}a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #7674e2;outline-offset:3px}.wrap{width:min(1176px,calc(100% - 48px));margin:auto}.mast{background:#17213b;color:white;padding:32px 0 26px;border-top:5px solid #8293ff}.mast h1{margin:0;font-size:clamp(1.75rem,4vw,2.65rem);line-height:1.16;letter-spacing:-.065em}.mast p{margin:9px 0 0;color:#d6def1;font-size:1rem}.panel{margin:20px 0 22px;padding:19px 21px 17px;border:1px solid var(--rule);background:white;border-radius:13px}.filters{display:grid;grid-template-columns:minmax(210px,2fr) minmax(140px,1fr) minmax(180px,1fr) auto;gap:14px;align-items:end}label{display:block}.flabel{display:block;font-size:.9rem;font-weight:700;margin-bottom:4px}input[type="search"],select{width:100%;border:1px solid #b9c3d4;border-radius:7px;background:white;min-height:42px;padding:6px 10px;line-height:1.3}select{appearance:none;padding-right:29px;background-image:linear-gradient(45deg,transparent 50%,#45516d 50%),linear-gradient(135deg,#45516d 50%,transparent 50%);background-position:calc(100% - 15px) 50%,calc(100% - 10px) 50%;background-size:5px 5px;background-repeat:no-repeat}.check{display:flex;align-items:center;gap:6px;font-weight:650;min-height:42px;font-size:.93rem}.check input{width:17px;height:17px;accent-color:var(--brand)}.pills{margin-top:15px;display:flex;gap:7px;flex-wrap:wrap}.pills button,.more{padding:6px 12px;border-radius:20px;background:#f4f6fa;color:#46536b;border:1px solid var(--rule);font-size:.9rem;font-weight:650}.pills button[aria-pressed="true"]{background:var(--ink);color:white;border-color:var(--ink)}.pills .cnt{padding-left:4px;font-variant-numeric:tabular-nums}.found{margin:0 1px 10px;display:flex;align-items:baseline;justify-content:space-between;gap:10px}.found h2{font-size:1.25rem;letter-spacing:-.04em;margin:0}.found h2 span{color:var(--brand);font-variant-numeric:tabular-nums}.found small{font-size:.87rem;color:var(--muted)}.list{border:1px solid var(--rule);background:white;border-radius:12px;overflow:hidden}.line{display:grid;grid-template-columns:minmax(200px,2.3fr) minmax(90px,1.13fr) minmax(75px,.72fr) minmax(65px,.66fr) minmax(81px,.8fr) 34px;align-items:center;gap:12px}.head{padding:10px 16px;background:#e9edf5;color:#4f5b73;font-size:.86rem;font-weight:700}.row{border-top:1px solid var(--rule)}.row summary{padding:13px 16px;list-style:none;cursor:pointer;line-height:1.38}.row summary::-webkit-details-marker{display:none}.row summary:hover{background:#f7f9ff}.row[open] summary{background:#f2f5ff}.name{font-weight:700;overflow-wrap:anywhere;word-break:keep-all}.meta{display:flex;align-items:center;gap:5px 8px;flex-wrap:wrap;margin-top:4px;font-size:.81rem;font-weight:500;color:var(--muted)}.state{padding:1px 6px;border-radius:4px;font-size:.78rem;font-weight:650;background:#e9edf4;color:#47556d}.state.current{background:#e1f3e9;color:#23583f}.state.none{background:#fbefdc;color:#744923}.seller{font-size:.94rem;overflow-wrap:anywhere}.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.num.total{font-weight:760;color:#2b408e}.detailIcon{justify-self:end;width:28px;height:28px;border:1px solid #ced6e7;border-radius:50%;display:grid;place-items:center;color:#41506f}.detailIcon:after{content:"";width:7px;height:7px;border-right:1.7px solid;border-bottom:1.7px solid;transform:translateY(-2px) rotate(45deg)}.row[open] .detailIcon:after{transform:translateY(2px) rotate(225deg)}.smallLabel{display:none}.detail{padding:14px 20px 18px;background:#fafbfe;border-top:1px solid var(--rule)}.detail p{margin:0 0 8px;font-size:.92rem;color:#46536b;overflow-wrap:anywhere}.offers{list-style:none;padding:0;margin:3px 0 10px}.offers li{display:flex;align-items:center;gap:7px 18px;padding:8px 0;border-bottom:1px solid var(--rule);flex-wrap:wrap;font-size:.94rem}.offers strong{min-width:95px}.offers .breakdown{color:var(--muted)}.tools{display:flex;gap:10px;flex-wrap:wrap}.tools a,.offers a{font-size:.93rem;font-weight:650}.tools a{display:inline-block;background:white;border:1px solid #cbd4e6;border-radius:6px;padding:5px 10px;text-decoration:none}.empty{padding:24px 16px;color:var(--muted)}.more{display:block;margin:15px auto;border-radius:7px;background:white;padding:8px 20px}.more[hidden]{display:none}footer{color:var(--muted);font-size:.9rem;padding:12px 0 28px}.sr{position:absolute;height:1px;width:1px;overflow:hidden;clip-path:inset(50%)}@media(max-width:850px){.filters{grid-template-columns:1.5fr 1fr 1fr}.check{grid-column:1/-1;min-height:26px}.line{gap:8px;grid-template-columns:minmax(175px,1.8fr) minmax(68px,1fr) minmax(73px,.78fr) minmax(50px,.6fr) minmax(74px,.84fr) 28px}.num,.seller{font-size:.91rem}}
+@media(max-width:680px){.wrap{width:calc(100% - 28px)}.mast{padding:23px 0 20px}.mast p{font-size:.92rem}.panel{padding:13px 13px 12px;margin:14px 0 18px}.filters{grid-template-columns:1fr 1fr;gap:9px}.searchFld{grid-column:1/-1}.pills{margin-top:11px;gap:5px}.pills button{padding:5px 8px;font-size:.85rem}.found{align-items:end}.found small{font-size:.81rem;text-align:right}.head{display:none}.list{border:0;background:none;border-radius:0;overflow:visible}.row{border:1px solid var(--rule);background:white;border-radius:10px;overflow:hidden;margin:0 0 8px}.row summary{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px 13px;position:relative}.name{grid-column:1/-1;padding-right:31px}.seller{grid-column:1/-1;color:#46516a}.seller .smallLabel{display:inline;margin-right:5px}.num{text-align:left;font-size:1rem}.smallLabel{font-size:.8rem;color:var(--muted);display:block;font-weight:500}.detailIcon{position:absolute;right:12px;top:12px}.detail{padding:12px}.offers li{gap:4px 12px}.offers .breakdown{font-size:.88rem}.meta{font-size:.8rem}.tools a{font-size:.9rem}.flabel{font-size:.87rem}}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap"><h1>게임·주변기기 가격 비교</h1><p>재고 기준 __INVENTORY__ · 전체 __COUNT__개 · 온라인 가용 __ONLINE__개<br>최근 조사 __CHECKED__ · 상품별 가격과 판매처는 각 행의 확인일 기준입니다.</p></div></header>
+<main class="wrap">
+<section class="panel" aria-label="상품 검색 및 필터"><div class="filters">
+<label class="searchFld"><span class="flabel">상품 검색</span><input id="query" type="search" placeholder="상품명 또는 판매처" autocomplete="off"></label>
+<label><span class="flabel">상품 분류</span><select id="category"><option value="">모든 분류</option></select></label>
+<label><span class="flabel">가격 비교 기준</span><select id="basis"><option value="total">배송비 포함가</option><option value="item">상품가</option></select></label>
+<label class="check"><input id="online" type="checkbox">온라인 가용 상품만</label></div>
+<div id="states" class="pills" role="group" aria-label="가격 확인 상태"></div></section>
+<section aria-labelledby="found"><div class="found"><h2 id="found">상품 <span id="count"></span></h2><small>상품을 누르면 가격 출처와 판매처 링크를 볼 수 있습니다.</small></div>
+<div class="list"><div class="line head" aria-hidden="true"><span>상품명 · 확인 상태</span><span>대표 판매처</span><span class="num">상품가</span><span class="num">배송비</span><span class="num">합계</span><span></span></div><div id="list"></div></div>
+<button id="more" class="more" hidden type="button"></button>
+<div class="sr" id="announce" aria-live="polite" aria-atomic="true"></div>
+</section>
+<noscript>상품 목록을 보려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+</main>
+<footer class="wrap">확인한 판매처의 일반 배송 기준입니다. 가격과 재고는 조회 이후 달라질 수 있습니다. 도서산간 추가 배송비와 개인별 결제 혜택은 판매처에서 확인하세요.</footer>
+<script>
+"use strict";
+const items=__ITEMS__;
+const $ = id => document.getElementById(id);
+const text = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const locale = new Intl.NumberFormat('ko-KR');
+const collate = new Intl.Collator('ko',{numeric:true});
+const statusNames={all:'전체',current:'최근 조사에서 확인',master:'이전 확인가',none:'가격 미확인'};
+const isAmount=n=>typeof n==='number'&&Number.isFinite(n)&&n>=0;
+const amount=n=>isAmount(n)?locale.format(n)+'원':'—';
+const shipping=n=>n===0?'무료':amount(n);
+const total=o=>o&&isAmount(o.price)&&isAmount(o.shipping)?o.price+o.shipping:null;
+const key=s=>String(s??'').normalize('NFKC').toLocaleLowerCase('ko-KR').replace(/[\s_·-]+/g,'');
+const safe=u=>{try{const v=new URL(u);return ['https:','http:'].includes(v.protocol)?text(v.href):''}catch{return ''}};
+const link=(u,t)=>{const href=safe(u);return href?'<a href="'+href+'" target="_blank" rel="noopener noreferrer">'+text(t)+'<span class="sr"> (새 창)</span></a>':''};
+const state={status:'all',limit:25,rows:[]};
+const entries=items.map((item,index)=>({item,index,search:key([item.name,item.category,...item.offers.map(o=>o.seller)].join(' '))}));
+for(const cat of [...new Set(items.map(a=>a.category).filter(Boolean))].sort(collate.compare)) $('category').add(new Option(cat,cat));
+function score(o){if(!o)return Infinity;const v=$('basis').value==='total'?total(o):o.price;return isAmount(v)?v:Infinity}
+function compare(a,b){return score(a)-score(b)||(total(a)??Infinity)-(total(b)??Infinity)||(a?.price??Infinity)-(b?.price??Infinity)||collate.compare(a?.seller??'',b?.seller??'')}
+function getOffers(item){return [...item.offers].filter(o=>isAmount(o.price)&&o.price>0).sort(compare)}
+function update(){
+ const q=key($('query').value),cat=$('category').value,only=$('online').checked;
+ const filtered=entries.filter(x=>(!q||x.search.includes(q))&&(!cat||cat===x.item.category)&&(!only||x.item.online));
+ const counts={all:filtered.length,current:0,master:0,none:0};
+ filtered.forEach(x=>{counts[x.item.status]=(counts[x.item.status]||0)+1});
+ $('states').innerHTML=Object.entries(statusNames).map(([k,v])=>'<button type="button" data-status="'+k+'" aria-pressed="'+(state.status===k)+'">'+v+'<span class="cnt">'+counts[k]+'</span></button>').join('');
+ state.rows=filtered.filter(x=>state.status==='all'||x.item.status===state.status).map(x=>({...x,offers:getOffers(x.item)})).sort((a,b)=>({current:0,master:1,none:2}[a.item.status]-{current:0,master:1,none:2}[b.item.status])||compare(a.offers[0],b.offers[0])||collate.compare(a.item.name,b.item.name)||a.index-b.index);
+ state.limit=25;draw();
+}
+function row({item:a,offers}){
+ const best=offers[0],stateName=statusNames[a.status]||statusNames.none;
+ const priceCell=(k,v,t='')=>'<span class="num '+t+'"><span class="smallLabel">'+k+'</span>'+v+'</span>';
+ const extra=offers.map(o=>'<li><strong>'+text(o.seller)+'</strong><span class="breakdown">상품가 '+amount(o.price)+' · 배송비 '+shipping(o.shipping)+'</span><b>합계 '+amount(total(o))+'</b>'+link(o.url,'판매처 상품 보기')+'</li>').join('');
+ const date=a.date?'<time datetime="'+text(a.date)+'">'+text(a.date.replaceAll('-','. '))+'</time>':'';
+ const detailNotes=(a.note?'<p>'+text(a.note)+'</p>':'')+(a.status==='master'?'<p>이번 조사에서 가격을 다시 확인할 수 없어 마지막 확인 가격을 표시합니다.</p>':'');
+ return '<details class="row"><summary class="line"><span class="name">'+text(a.name)+'<span class="meta"><span class="state '+(a.status==='current'?'current':a.status==='none'?'none':'master')+'">'+stateName+'</span>'+text(a.category||'')+(date?' · '+date:'')+'</span></span><span class="seller"><span class="smallLabel">판매처</span>'+text(best ? [...new Set(offers.filter(o=>o.price===best.price&&o.shipping===best.shipping).map(o=>o.seller))].join(' · ') : '—')+'</span>'+priceCell('상품가',amount(best?.price))+priceCell('배송비',shipping(best?.shipping))+priceCell('합계',amount(total(best)),'total')+'<span class="detailIcon" aria-hidden="true"></span></summary><div class="detail">'+detailNotes+(extra?'<ul class="offers">'+extra+'</ul>':'')+'<div class="tools">'+link(a.compareUrl,'가격 출처 보기')+link(a.searchUrl,'네이버쇼핑 검색')+'</div></div></details>';
+}
+function draw(append=false){
+ const displayed=state.rows.slice(0,state.limit);
+ const list=$('list');
+ if(append)list.insertAdjacentHTML('beforeend',displayed.slice(list.children.length).map(row).join(''));
+ else list.innerHTML=displayed.length?displayed.map(row).join(''):'<div class="empty">조건에 맞는 상품이 없습니다.</div>';
+ $('count').textContent=state.rows.length+'개';
+ $('more').hidden=displayed.length>=state.rows.length;
+ $('more').textContent='상품 더 보기 ('+displayed.length+' / '+state.rows.length+')';
+ $('announce').textContent='상품 '+state.rows.length+'개 중 '+displayed.length+'개 표시';
+}
+$('query').addEventListener('input',update);
+for(const id of ['category','basis','online'])$(id).addEventListener('change',update);
+$('states').addEventListener('click',e=>{const btn=e.target.closest('button');if(btn){state.status=btn.dataset.status;update();$('states').querySelector('[data-status="'+state.status+'"]').focus()}});
+$('more').addEventListener('click',()=>{state.limit+=25;draw(true)});
+update();
+</script></body></html>
