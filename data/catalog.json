@@ -1,9 +1,9 @@
 {
  "schema": 1,
- "revision": 16,
+ "revision": 17,
  "inventoryDate": "2026-12-10",
- "checkedDate": "2026-12-25",
- "checkedAt": "2026-12-25T05:15:56+00:00",
+ "checkedDate": "2026-12-26",
+ "checkedAt": "2026-12-26T05:14:00+00:00",
  "items": [
   {
    "name": "커비의에어라이더 큐브키링",
@@ -229,7 +229,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%8A%88%ED%8D%BC%EB%A7%88%EB%A6%AC%EC%98%A4+%EC%98%A4%EB%94%94%EC%84%B8%EC%9D%B4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p011",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -338,7 +338,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+PRO%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p013",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -426,7 +426,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EB%A7%88%EB%A6%AC%EC%98%A4%EC%B9%B4%ED%8A%B88%EB%94%94%EB%9F%AD%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p014",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -514,7 +514,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%A1%B0%EC%9D%B4%EC%BD%98LR+%EB%84%A4%EC%98%A8%EA%B7%B8%EB%A6%B0%ED%95%91%ED%81%AC&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p015",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -602,7 +602,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EB%B3%84%EC%9D%98%EC%BB%A4%EB%B9%84+%EC%8A%A4%ED%83%80%EC%96%BC%EB%9D%BC%EC%9D%B4%EC%A6%88&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p016",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -690,7 +690,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EB%89%B4%EC%8A%88%ED%8D%BC%EB%A7%88%EB%A6%AC%EC%98%A4%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4U%EB%94%94%EB%9F%AD%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p017",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -778,7 +778,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%8A%A4%ED%84%B0+%EC%8B%A4%EB%93%9C&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p018",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -866,7 +866,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%A1%B0%EC%9D%B4%EC%BD%98LR+%EB%84%A4%EC%98%A8%ED%8D%BC%ED%94%8C%EC%98%A4%EB%A0%8C%EC%A7%80&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p019",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -954,7 +954,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EB%A7%81%ED%94%BC%ED%8A%B8%EC%96%B4%EB%93%9C%EB%B2%A4%EC%B2%98&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p020",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1042,7 +1042,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EB%A3%A8%EC%9D%B4%EC%A7%80%EB%A7%A8%EC%85%983&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p021",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1130,7 +1130,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EB%AA%A8%EC%97%AC%EB%B4%90%EC%9A%94%EB%8F%99%EB%AC%BC%EC%9D%98%EC%88%B2&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p022",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1206,7 +1206,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%8F%99%EB%AC%BC%EC%9D%98+%EC%88%B2+%EC%95%84%EB%AF%B8%EB%B3%B4+%EC%B9%B4%EB%93%9C+1%ED%83%84+%C2%B7+%ED%95%9C%EA%B8%80%ED%8C%90+1%ED%8C%A9&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p023",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1228,7 +1228,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%8F%99%EB%AC%BC%EC%9D%98+%EC%88%B2+%EC%95%84%EB%AF%B8%EB%B3%B4+%EC%B9%B4%EB%93%9C+2%ED%83%84+%C2%B7+%ED%95%9C%EA%B8%80%ED%8C%90+1%ED%8C%A9&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p024",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1256,7 +1256,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%8F%99%EB%AC%BC%EC%9D%98+%EC%88%B2+%EC%95%84%EB%AF%B8%EB%B3%B4+%EC%B9%B4%EB%93%9C+3%ED%83%84+%C2%B7+%ED%95%9C%EA%B8%80%ED%8C%90+1%ED%8C%A9&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p025",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1278,7 +1278,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%8F%99%EB%AC%BC%EC%9D%98+%EC%88%B2+%EC%95%84%EB%AF%B8%EB%B3%B4+%EC%B9%B4%EB%93%9C+4%ED%83%84+%C2%B7+%ED%95%9C%EA%B8%80%ED%8C%90+1%ED%8C%A9&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p026",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1306,7 +1306,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%8F%99%EB%AC%BC%EC%9D%98+%EC%88%B2+%EC%95%84%EB%AF%B8%EB%B3%B4+%ED%94%8C%EB%9F%AC%EC%8A%A4+%EC%B9%B4%EB%93%9C+%C2%B7+%EC%BA%A0%ED%95%91%EC%B9%B4+1%ED%8C%A9&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p027",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1394,7 +1394,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%8A%88%ED%8D%BC%EB%A7%88%EB%A6%AC%EC%98%A43D%EC%9B%94%EB%93%9C%2B%ED%93%A8%EB%A6%AC%EC%9B%94%EB%93%9C&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p028",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1482,7 +1482,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%8B%8C%ED%85%90%EB%8F%84+%EC%8A%A4%EC%9C%84%EC%B9%98+OLED+%ED%99%94%EC%9D%B4%ED%8A%B8+%EB%B3%B8%EC%B2%B4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p029",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unconfirmed_lower"
   },
@@ -1570,7 +1570,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EB%B3%84%EC%9D%98%EC%BB%A4%EB%B9%84+%EB%94%94%EC%8A%A4%EC%BB%A4%EB%B2%84%EB%A6%AC&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p030",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1622,7 +1622,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%ED%9C%B4%EB%8C%80%EC%9A%A9+%EC%BC%80%EC%9D%B4%EC%8A%A4+%26+%ED%99%94%EB%A9%B4+%EB%B3%B4%ED%98%B8+%ED%95%84%EB%A6%84&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p031",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unconfirmed_lower"
   },
@@ -1644,7 +1644,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%8F%99%EB%AC%BC%EC%9D%98+%EC%88%B2+%EC%95%84%EB%AF%B8%EB%B3%B4+%EC%B9%B4%EB%93%9C+5%ED%83%84+%C2%B7+%ED%95%9C%EA%B8%80%ED%8C%90+1%ED%8C%A9&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p032",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1732,7 +1732,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EB%AA%A8%EC%97%AC%EB%B4%90%EC%9A%94%EB%8F%99%EB%AC%BC%EC%9D%98%EC%88%B2+%ED%95%B4%ED%94%BC%ED%99%88%ED%8C%8C%EB%9D%BC%EB%8B%A4%EC%9D%B4%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p033",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1820,7 +1820,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%ED%8F%AC%EC%BC%93%EB%AA%AC%EB%A0%88%EC%A0%84%EB%93%9C+%EC%95%84%EB%A5%B4%EC%84%B8%EC%9A%B0%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p034",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1908,7 +1908,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%8A%A4%ED%8F%AC%EC%B8%A0&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p035",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -1996,7 +1996,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EB%A7%88%EB%A6%AC%EC%98%A4%EC%B9%B4%ED%8A%B88%EB%94%94%EB%9F%AD%EC%8A%A4+%EB%B6%80%EC%8A%A4%ED%84%B0%EC%BD%94%EC%8A%A4%ED%8C%A8%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p036",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2084,7 +2084,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%8A%A4%ED%94%8C%EB%9E%98%ED%88%B03&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p037",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2172,7 +2172,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%8A%A4%ED%84%B0+%EC%8A%A4%EC%B9%BC%EB%A0%9B&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p038",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2260,7 +2260,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EB%B3%84%EC%9D%98%EC%BB%A4%EB%B9%84+WII%EB%94%94%EB%9F%AD%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p039",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2348,7 +2348,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%A0%A4%EB%8B%A4%EC%9D%98%EC%A0%84%EC%84%A4+%ED%8B%B0%EC%96%B4%EC%8A%A4%EC%98%A4%EB%B8%8C%EB%8D%94%ED%82%B9%EB%8D%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p040",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2436,7 +2436,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%ED%94%BC%ED%81%AC%EB%AF%BC4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p041",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2524,7 +2524,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%8A%88%ED%8D%BC%EB%A7%88%EB%A6%AC%EC%98%A4%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4+%EC%9B%90%EB%8D%94&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p042",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2552,7 +2552,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%A1%B0%EC%9D%B4%EC%BD%98LR+%ED%8C%8C%EC%8A%A4%ED%85%94%ED%95%91%ED%81%AC&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p043",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2640,7 +2640,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EB%A7%88%EB%A6%AC%EC%98%A4%ED%8C%8C%ED%8B%B0+%EC%9E%BC%EB%B2%84%EB%A6%AC&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p044",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2728,7 +2728,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A1%B0%EC%9D%B4%EC%BD%982LR+%EB%9D%BC%EC%9D%B4%ED%8A%B8%EB%B8%94%EB%A3%A8%EB%A0%88%EB%93%9C&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p045",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2816,7 +2816,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%ED%94%84%EB%A1%9C%EC%BB%A8%ED%8A%B8%EB%A1%A4%EB%9F%AC&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p046",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2904,7 +2904,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A1%B0%EC%9D%B4%EC%BD%982%EC%B6%A9%EC%A0%84%EA%B7%B8%EB%A6%BD&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p047",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -2992,7 +2992,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A1%B0%EC%9D%B4%EC%BD%982%ED%95%B8%EB%93%A42%EA%B0%9C%EC%84%B8%ED%8A%B8&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p048",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -3080,7 +3080,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%8A%A4%EC%9C%84%EC%B9%98+2%ED%9C%B4%EB%8C%80%EC%9A%A9%EC%BC%80%EC%9D%B4%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p049",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -3168,7 +3168,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A0%A4%EB%8B%A4%EC%9D%98%EC%A0%84%EC%84%A4+%EB%B8%8C%EB%A0%88%EC%8A%A4%EC%98%A4%EB%B8%8C%EB%8D%94%EC%99%80%EC%9D%BC%EB%93%9C+%EC%8A%A4%EC%9C%84%EC%B9%98+2%EC%97%90%EB%94%94%EC%85%98&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p050",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -3256,7 +3256,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A0%A4%EB%8B%A4%EC%9D%98%EC%A0%84%EC%84%A4+%ED%8B%B0%EC%96%B4%EC%8A%A4%EC%98%A4%EB%B8%8C%EB%8D%94%ED%82%B9%EB%8D%A4+%EC%8A%A4%EC%9C%84%EC%B9%98+2%EC%97%90%EB%94%94%EC%85%98&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p051",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -3344,7 +3344,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%B3%B8%EC%B2%B4+%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%A7%88%EB%A6%AC%EC%98%A4%EC%B9%B4%ED%8A%B8%EC%9B%94%EB%93%9C%EB%B2%88%EB%93%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p052",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -3432,7 +3432,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+AC%EC%96%B4%EB%8C%91%ED%84%B0&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p053",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -3520,7 +3520,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%8A%A4%EC%9C%84%EC%B9%98+2%EC%B9%B4%EB%A9%94%EB%9D%BC&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p054",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -3608,7 +3608,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%A7%88%EB%A6%AC%EC%98%A4%EC%B9%B4%ED%8A%B8%EC%9B%94%EB%93%9C&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p055",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -3696,7 +3696,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%8F%99%ED%82%A4%EC%BD%A9%EB%B0%94%EB%82%9C%EC%9E%90&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p056",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -3784,7 +3784,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%A7%88%EB%A6%AC%EC%98%A4%ED%8C%8C%ED%8B%B0+%EC%9E%BC%EB%B2%84%EB%A6%AC%2B%EC%9E%BC%EB%B2%84%EB%A6%ACTV&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p057",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -3872,7 +3872,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%84%B8%EA%B3%84%EA%B2%8C%EC%9E%84%EC%A0%84%EC%A7%9151&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p058",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -3960,7 +3960,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%B3%84%EC%9D%98%EC%BB%A4%EB%B9%84+%EB%94%94%EC%8A%A4%EC%BB%A4%EB%B2%84%EB%A6%AC%2B%EC%8A%A4%ED%83%80%EB%A6%AC%EC%9B%94%EB%93%9C&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p059",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -4048,7 +4048,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%8A%A4%ED%84%B0+%EB%A0%88%EC%A0%84%EB%93%9CZ-A&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p060",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -4136,7 +4136,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%8A%A4%ED%84%B0+%EB%A0%88%EC%A0%84%EB%93%9CZ-A&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p061",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -4224,7 +4224,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%8A%88%ED%8D%BC%EB%A7%88%EB%A6%AC%EC%98%A4%EA%B0%A4%EB%9F%AD%EC%8B%9C%2B%EA%B0%A4%EB%9F%AD%EC%8B%9C2&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p062",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -4312,7 +4312,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A0%A4%EB%8B%A4%EB%AC%B4%EC%8C%8D+%EB%B4%89%EC%9D%B8%EC%A0%84%EA%B8%B0&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p063",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -4400,7 +4400,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%BB%A4%EB%B9%84%EC%9D%98%EC%97%90%EC%96%B4%EB%9D%BC%EC%9D%B4%EB%8D%94&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p064",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -4488,7 +4488,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%8A%A4%ED%84%B0+%EB%A0%88%EC%A0%84%EB%93%9CZ-A+%EB%A9%94%EA%B0%80%EC%B0%A8%EC%9B%90%EB%9F%AC%EC%8B%9C&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p065",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -4564,7 +4564,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A1%B0%EC%9D%B4%EC%BD%982LR+%EB%9D%BC%EC%9D%B4%ED%8A%B8%ED%8D%BC%ED%94%8C%EA%B7%B8%EB%A6%B0&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p066",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -4652,7 +4652,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%A7%88%EB%A6%AC%EC%98%A4%ED%85%8C%EB%8B%88%EC%8A%A4+%ED%94%BC%EB%B2%84&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p067",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -4740,7 +4740,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%8A%88%ED%8D%BC%EB%A7%88%EB%A6%AC%EC%98%A4%EB%B8%8C%EB%9D%BC%EB%8D%94%EC%8A%A4%EC%9B%90%EB%8D%94%2B%EB%8B%A4%ED%95%A8%EA%BB%98%EB%B0%A9%EC%9A%B8%ED%8C%8C%ED%81%AC&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p068",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -4828,7 +4828,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+%EC%B9%9C%EA%B5%AC%EB%AA%A8%EC%95%84%EC%95%84%EC%9D%BC%EB%9E%9C%EB%93%9C+%EB%91%90%EA%B7%BC%EB%91%90%EA%B7%BC%EB%9D%BC%EC%9D%B4%ED%94%84&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p069",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -4916,7 +4916,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%9A%94%EC%8B%9C%EC%99%80%EC%8B%A0%EA%B8%B0%ED%95%9C%EB%8F%84%EA%B0%90&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p070",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5004,7 +5004,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%8A%A4%ED%83%80%ED%8F%AD%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p071",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5092,7 +5092,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%8A%A4%ED%94%8C%EB%9E%98%ED%88%B0+%EB%A0%88%EC%9D%B4%EB%8D%94%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p072",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5181,7 +5181,7 @@
    "note": "",
    "id": "p073",
    "needsReconfirmation": true,
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "checkResult": "unavailable"
   },
   {
@@ -5268,7 +5268,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A1%B0%EC%9D%B4%EC%BD%982LR+%EB%B8%94%EB%A3%A8%EB%9D%BC%EC%9D%B4%ED%8A%B8%EC%98%90%EB%A1%9C&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p074",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5296,7 +5296,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%ED%8F%AC%EC%BC%93%EB%AA%AC%EB%8F%84%EA%B0%90+%EA%B2%8C%EC%9E%84%EC%B9%B4%EB%93%9C+%EC%BC%80%EC%9D%B4%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "소매 단품 1개 기준입니다.",
    "id": "p075",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5324,7 +5324,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+HORI+%EB%A9%94%ED%83%80%EB%AA%BD+%EB%8D%B0%EC%BD%94%EB%A0%88%EC%9D%B4%EC%85%98+%ED%8C%8C%EC%9A%B0%EC%B9%98&exused=true&exagency=true&sort=price_asc",
    "note": "소매 단품 1개 기준입니다. 이마트몰은 배송지에 따라 배송 조건이 달라질 수 있습니다.",
    "id": "p076",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5352,7 +5352,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+HORI+%ED%8F%AC%EC%BD%94%ED%94%BC%EC%95%84+%EB%B3%BC%ED%8A%B8%EC%BC%80%EC%9D%B4%EC%8A%A4+%EC%8A%AC%EB%A6%BC+%28%ED%95%98%EC%9D%B4%EB%B8%8C%EB%A6%AC%EB%93%9C+%ED%8C%8C%EC%9A%B0%EC%B9%98%29&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p077",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5380,7 +5380,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%AC%B4%EC%84%A0+%ED%98%B8%EB%A6%AC%ED%8C%A8%EB%93%9C+%ED%84%B0%EB%B3%B4+%EC%BB%A4%EB%B9%84+%26+%EC%9B%A8%EC%9D%B4%EB%93%A4%EB%94%94&exused=true&exagency=true&sort=price_asc",
    "note": "소매 단품 1개 기준입니다.",
    "id": "p078",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5468,7 +5468,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A0%9C%EB%85%B8%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C%ED%81%AC%EB%A1%9C%EB%8B%88%ED%81%B4%EC%8A%A4+%EB%94%94%ED%94%BC%EB%8B%88%ED%8B%B0%EB%B8%8C%EC%97%90%EB%94%94%EC%85%98+NS2E&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p079",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5477,7 +5477,7 @@
    "category": "캐릭터 굿즈",
    "online": true,
    "status": "current",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "offers": [
     {
      "seller": "소프라노몰",
@@ -5490,7 +5490,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%8B%8C%ED%85%90%EB%8F%84+%EB%A7%88%EB%A6%AC%EC%98%A4+%EB%B4%89%EC%A0%9C%EC%9D%B8%ED%98%95+S&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p080",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": false,
    "checkResult": "verified"
   },
@@ -5499,7 +5499,7 @@
    "category": "캐릭터 굿즈",
    "online": true,
    "status": "current",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "offers": [
     {
      "seller": "소프라노몰",
@@ -5518,7 +5518,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%8B%8C%ED%85%90%EB%8F%84+%EB%A3%A8%EC%9D%B4%EC%A7%80+%EB%B4%89%EC%A0%9C%EC%9D%B8%ED%98%95+S&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p081",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": false,
    "checkResult": "verified"
   },
@@ -5527,7 +5527,7 @@
    "category": "캐릭터 굿즈",
    "online": true,
    "status": "current",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "offers": [
     {
      "seller": "소프라노몰",
@@ -5540,7 +5540,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%8B%8C%ED%85%90%EB%8F%84+%EA%B5%BC%EB%B0%94+%EB%B4%89%EC%A0%9C%EC%9D%B8%ED%98%95+S&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p082",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": false,
    "checkResult": "verified"
   },
@@ -5549,7 +5549,7 @@
    "category": "캐릭터 굿즈",
    "online": true,
    "status": "current",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "offers": [
     {
      "seller": "소프라노몰",
@@ -5562,7 +5562,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%8B%8C%ED%85%90%EB%8F%84+%ED%82%A4%EB%85%B8%ED%94%BC%EC%98%A4%EB%8C%80%EC%9E%A5+%EB%B4%89%EC%A0%9C%EC%9D%B8%ED%98%95+%28%EC%84%9C+%EC%9E%88%EB%8A%94+%EC%9E%90%EC%84%B8%29&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p083",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": false,
    "checkResult": "verified"
   },
@@ -5571,7 +5571,7 @@
    "category": "캐릭터 굿즈",
    "online": true,
    "status": "current",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "offers": [
     {
      "seller": "소프라노몰",
@@ -5584,7 +5584,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%B3%84%EC%9D%98+%EC%BB%A4%EB%B9%84+%EB%B4%89%EC%A0%9C%EC%9D%B8%ED%98%95+M&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p084",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": false,
    "checkResult": "verified"
   },
@@ -5593,7 +5593,7 @@
    "category": "캐릭터 굿즈",
    "online": true,
    "status": "current",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "offers": [
     {
      "seller": "수정게임",
@@ -5606,7 +5606,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EB%B3%84%EC%9D%98+%EC%BB%A4%EB%B9%84+%EA%B3%B5%EC%A4%91%EB%B6%80%EC%96%91+%EB%A7%88%EC%8A%A4%EC%BD%94%ED%8A%B8&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p085",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": false,
    "checkResult": "verified"
   },
@@ -5694,7 +5694,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%98%A4%EB%B9%84%ED%83%88%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p086",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5782,7 +5782,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%ED%8C%8C%EC%9D%B4%EC%96%B4%EC%97%A0%EB%B8%94%EB%A0%98+%EB%A7%8C%EC%9E%90%EC%B2%9C%ED%99%8D+%EC%9D%BC%EB%B0%98%ED%8C%90&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p087",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5870,7 +5870,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8+%EB%8D%98%EC%A0%84%EC%8A%A42&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p088",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -5958,7 +5958,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%8A%A4%ED%8F%AC%EC%B8%A0+%EB%A6%AC%EC%A1%B0%ED%8A%B8&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p089",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -6046,7 +6046,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A0%9C%EB%85%B8%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C+%ED%81%B4%EB%A1%9C%EB%8B%88%ED%81%B4%EC%8A%A42+NS2E&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p090",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -6134,7 +6134,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EA%B7%80%EB%A9%B8%EC%9D%98%EC%B9%BC%EB%82%A0+%ED%9E%88%EB%85%B8%EC%B9%B4%EB%AF%B8%ED%98%88%ED%92%8D%EB%8B%B4NS2E%2B%EC%BA%90%EB%A6%AD%ED%84%B0%ED%8C%A8%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p091",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -6222,7 +6222,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%A7%88%EC%9D%B8%ED%81%AC%EB%9E%98%ED%94%84%ED%8A%B8&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p092",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -6310,7 +6310,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%8A%A4%ED%85%94%EB%9D%BC%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C+%EC%BB%B4%ED%94%8C%EB%A6%AC%ED%8A%B8%EC%97%90%EB%94%94%EC%85%98&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p093",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -6398,7 +6398,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%B3%B8%EC%B2%B4+%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%8A%A4%ED%8F%AC%EC%B8%A0+%EB%A6%AC%EC%A1%B0%ED%8A%B8%EC%84%B8%ED%8A%B8&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p094",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -6486,7 +6486,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%AA%AC%EC%8A%A4%ED%84%B0%ED%97%8C%ED%84%B0+%EC%99%80%EC%9D%BC%EC%A6%88+%EB%94%94%EB%9F%AD%EC%8A%A4%EC%97%90%EB%94%94%EC%85%98&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p095",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -6574,7 +6574,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A0%A4%EB%8B%A4%EC%9D%98%EC%A0%84%EC%84%A4+%EC%8B%9C%EA%B0%84%EC%9D%98%EC%98%A4%EC%B9%B4%EB%A6%AC%EB%82%98&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p096",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -6597,7 +6597,7 @@
    "note": "12월 10일 확인한 국내 정품 단품 판매처는 일시품절입니다.",
    "id": "p097",
    "needsReconfirmation": true,
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "checkResult": "unavailable"
   },
   {
@@ -6684,7 +6684,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%ED%94%BC%ED%81%AC%EB%AF%BC4+NS2E%2B%EB%88%84%EA%B5%AC%EB%82%98%EB%8F%84%EC%A0%84%21%EA%B3%84%ED%9A%8D%EB%A0%A5+%ED%85%8C%EC%8A%A4%ED%8A%B8&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p098",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -6772,7 +6772,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%ED%8F%AC%EC%BC%93%EB%AA%AC+%ED%8F%AC%EC%BD%94%ED%94%BC%EC%95%84%2B%EC%9D%B5%EC%8A%A4%ED%8C%AC%EC%85%98%ED%8C%A8%EC%8A%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p099",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -6860,7 +6860,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%ED%8F%AC%EC%BC%93%EB%AA%AC%EC%8A%A4%ED%84%B0+%EB%A0%88%EC%A0%84%EB%93%9CZ-A%2B%EB%A9%94%EA%B0%80%EC%B0%A8%EC%9B%90%EB%9F%AC%EC%8B%9C&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p100",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -6948,7 +6948,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%B3%B8%EC%B2%B4+%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%AA%AC%EC%8A%A4%ED%84%B0%ED%97%8C%ED%84%B0+%EC%99%80%EC%9D%BC%EC%A6%88+%EC%84%B8%ED%8A%B8&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p101",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -7036,7 +7036,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%ED%97%AC%EB%A1%9C%ED%82%A4%ED%8B%B0+%ED%8C%8C%ED%8B%B0%EB%9E%9C%EB%93%9C+%EB%8D%B0%EC%9D%B4%EC%9B%90%EC%97%90%EB%94%94%EC%85%98&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p102",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -7088,7 +7088,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%AC%B4%EC%84%A0+%ED%98%B8%EB%A6%AC%ED%8C%A8%EB%93%9C+%ED%84%B0%EB%B3%B4+%EC%A0%A4%EB%8B%A4%EC%9D%98%EC%A0%84%EC%84%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p103",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -7116,7 +7116,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%ED%91%B8%EC%8B%9C%EC%B9%B4%EB%93%9C%EC%BC%80%EC%9D%B4%EC%8A%A4+6+%EC%A0%A4%EB%8B%A4%EC%9D%98%EC%A0%84%EC%84%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p104",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unconfirmed_lower"
   },
@@ -7138,7 +7138,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%8A%AC%EB%A6%BC%ED%95%98%EB%93%9C%ED%8C%8C%EC%9A%B0%EC%B9%98+%EC%A0%A4%EB%8B%A4%EC%9D%98%EC%A0%84%EC%84%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p105",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -7160,7 +7160,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%9D%BC%EB%A0%89%ED%8A%B8%EB%A6%AD%EC%8B%9C%EA%B0%84%EC%9D%98%EC%98%A4%EC%B9%B4%EB%A6%AC%EB%82%98+%EC%A0%A4%EB%8B%A4%EC%9D%98%EC%A0%84%EC%84%A4&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p106",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -7248,7 +7248,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A0%9C%EB%85%B8%EB%B8%94%EB%A0%88%EC%9D%B4%EB%93%9C3+NS2E&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p107",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -7336,7 +7336,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EB%B3%B8%EC%B2%B4+%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%85%80%EB%A0%89%ED%8A%B8%EC%9B%90%EC%84%B8%ED%8A%B8&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p108",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   },
@@ -7424,7 +7424,7 @@
    "searchUrl": "https://search.shopping.naver.com/search/all?query=%EC%8A%A4%EC%9C%84%EC%B9%98+2+%EC%A7%84%EA%B2%A9%EC%9D%98%EA%B1%B0%EC%9D%B83&exused=true&exagency=true&sort=price_asc",
    "note": "",
    "id": "p109",
-   "lastAttemptDate": "2026-12-25",
+   "lastAttemptDate": "2026-12-26",
    "needsReconfirmation": true,
    "checkResult": "unavailable"
   }
